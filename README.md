@@ -17,12 +17,9 @@ I'm an AWS Certified Data Engineer with 2+ years of experience developing and im
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 26 mins
+Total Time: 0 secs
 
-Python   21 mins               ██████████████▒░░░░░░░░░░   57.30 %
-Other    11 mins               ███████▓░░░░░░░░░░░░░░░░░   31.14 %
-JSON     4 mins                ██▓░░░░░░░░░░░░░░░░░░░░░░   11.21 %
-netrw    0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
