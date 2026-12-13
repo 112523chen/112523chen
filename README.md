@@ -19,9 +19,7 @@ I'm an AWS Certified Data Engineer with 2+ years of experience developing and im
 ```txt
 Total Time: 0 secs
 
-TypeScript   0 secs                █████████████████░░░░░░░░   67.39 %
-Other        0 secs                ██████░░░░░░░░░░░░░░░░░░░   23.91 %
-netrw        0 secs                ██▒░░░░░░░░░░░░░░░░░░░░░░   08.70 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
